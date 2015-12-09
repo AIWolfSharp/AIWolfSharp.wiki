@@ -1,4 +1,5 @@
 After connection to server, agent wait for request packet, and send reply packet if necessary.
+The packet from the server is converted into JSON as shown in following examples.
 
 |request|when|contents|reply|notes|example|
 |:---|:---|:---|:---|:---|:---|
