@@ -1,4 +1,4 @@
-After the connection to the game server established, the agent waits for the request packets from the server,
+If the connection to the game server is established, the agent waits for the request packets from the server,
 and sends the reply packets if necessary.
 The request packet is converted into JSON before sending to the agent as shown in the following examples.
 
