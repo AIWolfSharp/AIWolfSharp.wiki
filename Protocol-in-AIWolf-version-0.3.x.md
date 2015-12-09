@@ -1,5 +1,6 @@
-After connection to server, agent wait for request packet, and send reply packet if necessary.
-The packet from the server is converted into JSON as shown in following examples.
+After the connection to the game server, the agent wait for the request packet from the server,
+and send the reply packet if necessary.
+The request packet is converted into JSON before sending to the agent as shown in the following examples.
 
 |request|when|contents|reply|notes|example|
 |:---|:---|:---|:---|:---|:---|
